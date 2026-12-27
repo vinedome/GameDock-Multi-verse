@@ -1,1 +1,2 @@
-contains subapase keys coming up
+VITE_SUPABASE_URL=https://aeixzuojhxtbtbrafqsd.supabase.co
+VITE_SUPABASE_ANON_KEY=YOUR_PUBLISHABLE_KEY
