@@ -1,0 +1,1 @@
+this player account is where player detailing are updated! not stored
