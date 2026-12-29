@@ -17,7 +17,7 @@ create table if not exists public.gamedock_admin_bootstrap (
 
 -- Replace this sample phrase with your own long random activation code.
 insert into public.gamedock_admin_bootstrap(id,code_hash)
-values (true, encode(digest('@Genius100','sha256'),'hex'))
+values (true, encode(digest('GameDock-Admin-BlueSky-82X9-K7P4-Private','sha256'),'hex'))
 on conflict (id) do nothing;
 
 create table if not exists public.gamedock_game_submissions (
