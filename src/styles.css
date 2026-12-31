@@ -109,7 +109,7 @@
 @media(max-width:700px){.full-public-profile .profile-top{align-items:center}.full-public-profile .stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 
-/* Grand Gist chat avatars: fixed circular photo with the existing verification badge overlay. */
+/* Grand Gist chat avatars: clip the photo to a true circle while allowing the badge to overlap outside it. */
 .chat-message .chat-avatar{
   position:relative!important;
   display:block!important;
@@ -128,21 +128,22 @@
   isolation:isolate!important;
 }
 .chat-message .chat-avatar>img:not(.chat-verified-badge){
-  position:relative!important;
+  position:absolute!important;
+  inset:0!important;
   z-index:0!important;
   display:block!important;
   box-sizing:border-box!important;
-  flex:0 0 34px!important;
-  width:34px!important;
-  height:34px!important;
-  min-width:34px!important;
-  min-height:34px!important;
-  max-width:34px!important;
-  max-height:34px!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  max-width:100%!important;
+  max-height:100%!important;
   aspect-ratio:1 / 1!important;
   object-fit:cover!important;
   object-position:center!important;
   border-radius:50%!important;
+  clip-path:circle(50%)!important;
   overflow:hidden!important;
 }
 .chat-message .chat-avatar>.chat-verified-badge{
@@ -162,5 +163,6 @@
   border-radius:50%!important;
   background:#101521!important;
   padding:1px!important;
+  filter:drop-shadow(0 1px 3px #0009)!important;
   pointer-events:none!important;
 }
