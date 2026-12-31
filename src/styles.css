@@ -109,7 +109,58 @@
 @media(max-width:700px){.full-public-profile .profile-top{align-items:center}.full-public-profile .stats-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 
-/* Final verified-player chat avatar overlay: keep the photo visible and pin the badge to its lower-right edge. */
-.chat-message .chat-avatar{position:relative!important;display:grid!important;place-items:center!important;overflow:visible!important;isolation:isolate!important;width:34px!important;height:34px!important;min-width:34px!important;min-height:34px!important;border-radius:50%!important}
-.chat-message .chat-avatar>img:not(.chat-verified-badge){position:relative!important;z-index:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;border-radius:50%!important}
-.chat-message .chat-avatar>.chat-verified-badge{position:absolute!important;z-index:3!important;right:-3px!important;bottom:-3px!important;display:block!important;width:16px!important;height:16px!important;min-width:16px!important;min-height:16px!important;max-width:16px!important;max-height:16px!important;object-fit:contain!important;border-radius:50%!important;background:#101521!important;padding:1px!important;pointer-events:none!important}
+/* Grand Gist chat avatars: fixed circular photo with the existing verification badge overlay. */
+.chat-message .chat-avatar{
+  position:relative!important;
+  display:block!important;
+  box-sizing:border-box!important;
+  flex:0 0 34px!important;
+  width:34px!important;
+  height:34px!important;
+  min-width:34px!important;
+  min-height:34px!important;
+  max-width:34px!important;
+  max-height:34px!important;
+  aspect-ratio:1 / 1!important;
+  padding:0!important;
+  border-radius:50%!important;
+  overflow:visible!important;
+  isolation:isolate!important;
+}
+.chat-message .chat-avatar>img:not(.chat-verified-badge){
+  position:relative!important;
+  z-index:0!important;
+  display:block!important;
+  box-sizing:border-box!important;
+  flex:0 0 34px!important;
+  width:34px!important;
+  height:34px!important;
+  min-width:34px!important;
+  min-height:34px!important;
+  max-width:34px!important;
+  max-height:34px!important;
+  aspect-ratio:1 / 1!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  border-radius:50%!important;
+  overflow:hidden!important;
+}
+.chat-message .chat-avatar>.chat-verified-badge{
+  position:absolute!important;
+  z-index:3!important;
+  right:-3px!important;
+  bottom:-3px!important;
+  display:block!important;
+  box-sizing:border-box!important;
+  width:16px!important;
+  height:16px!important;
+  min-width:16px!important;
+  min-height:16px!important;
+  max-width:16px!important;
+  max-height:16px!important;
+  object-fit:contain!important;
+  border-radius:50%!important;
+  background:#101521!important;
+  padding:1px!important;
+  pointer-events:none!important;
+}
